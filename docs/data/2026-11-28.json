@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-28",
+  "display_date": "November 28, 2026",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken",
+          "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200"
+        },
+        {
+          "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+          "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+        },
+        {
+          "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+          "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "What is the globe icon on your MacBook keyboard used for?",
+          "link": "https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/what-is-the-globe-icon-on-your-macbook-keyboard-used-for/l-intro-1795004078.jpg"
+        },
+        {
+          "title": "I tried 20+ Android TV VPNs this year and these are the ones I\u2019d save on this Black Friday \u2014 VPNs for beginners, 4K streaming, and good savings",
+          "link": "https://www.techradar.com/vpn/vpn-services/i-tried-20-android-tv-vpns-here-are-deals-id-choose",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/CTxBxq6TAQuGDjuxdfMRfG-1920-80.jpg"
+        },
+        {
+          "title": "A tech girlie\u2019s Black Friday guide to fabulous nails",
+          "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25553271/247186_Tippy_Type_AKrales_0089.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "title": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why",
+          "link": "https://www.engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/the-steam-decks-price-in-2022-vs-2026-has-nearly-doubled-heres-why/l-intro-1795050199.jpg"
+        },
+        {
+          "title": "Black Friday MacBook deals 2026: even bigger savings on MacBook Neo, MacBook Pro M6, and the new PROLED MacBook Pros as Cyber Monday draws near",
+          "link": "https://www.techradar.com/computing/macbooks/best-black-friday-macbook-deals-nov-28",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/WBQLMu3sqw2AP4kqjneznH-1920-80.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Startups & Funding",
+      "emoji": "\ud83d\ude80",
+      "color": "#FB923C",
+      "tint": "#FFEEE3",
+      "articles": [
+        {
+          "title": "This new sports app is designed specifically for women\u2019s sports",
+          "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/Womens-sports-rival-app.png?resize=1200,562"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+          "link": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lab-experiment-shows-h.jpg"
+        },
+        {
+          "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
+          "link": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/symmetry-shortcut-narr.jpg"
+        },
+        {
+          "title": "Scientists create stunning, non-fading paint without a single pigment",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/glossy-cars.webp"
+        },
+        {
+          "title": "APOD: 2026 November 28 \u2013 Apollo 17 VIP Site Anaglyph",
+          "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
+        },
+        {
+          "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/ultra-faint-galaxy-lap1-b.webp"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+          "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+          "source": "CoinDesk",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/8b9eafc261897071d833d5d80ed7831e8e6437d5-5712x4284.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        },
+        {
+          "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+          "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-14-gID_7.png"
+        },
+        {
+          "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+          "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/digital-yen-decrypt-style-gID_7.jpg"
+        },
+        {
+          "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+          "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+          "source": "CoinDesk",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/bfd80702a660a5deef3d056a315228038910dde5-1405x790.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        },
+        {
+          "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+          "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8H5C1A6GBRN04YFGTX7SKRM/justin-sun-vs-trump.jpg"
+        }
+      ]
+    }
+  ]
+}
