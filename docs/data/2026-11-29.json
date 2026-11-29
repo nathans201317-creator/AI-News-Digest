@@ -1,0 +1,208 @@
+{
+  "date": "2026-11-29",
+  "display_date": "November 29, 2026",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
+        },
+        {
+          "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "The best Cyber Monday deals in the UK in 2026: top picks from Amazon, Argos, Ninja, Lego and more",
+          "link": "https://www.techradar.com/live/news/cyber-monday-deals-uk-2026-november-29",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/LBnsp6fzHWfaQnYyLe2pjP-1920-80.jpg"
+        },
+        {
+          "title": "Cyber Monday home office deals 2026 live \u2014 our top workspace picks from FlexiSpot, Dell, Anker, Logitech and more as Black Friday sale rolls on",
+          "link": "https://www.techradar.com/live/news/cyber-monday-home-office-deals-2026-live",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/o3kdsa9YMf2q6eepbpZyrF-1920-80.jpg"
+        },
+        {
+          "title": "Lip Critic\u2019s Theft World is a thrilling blast of electro-punk",
+          "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&strip=all&crop=0,23.9092495637,100,52.1815008726"
+        },
+        {
+          "title": "How to use Gemini on Apple's CarPlay",
+          "link": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/how-to-use-gemini-on-apples-carplay/l-intro-1795516489.jpg"
+        },
+        {
+          "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+          "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        }
+      ]
+    },
+    {
+      "name": "Startups & Funding",
+      "emoji": "\ud83d\ude80",
+      "color": "#FB923C",
+      "tint": "#FFEEE3",
+      "articles": [
+        {
+          "title": "Is the newsletter business slowing down?",
+          "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+          "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg"
+        },
+        {
+          "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+          "link": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-distinct-studies-e.jpg"
+        },
+        {
+          "title": "A distant galaxy may host two supermassive black holes merging into one",
+          "link": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/-a-distant-galaxy-may.jpg"
+        },
+        {
+          "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/large-aiplane-wing.webp"
+        },
+        {
+          "title": "Ice at Mars\u2019 north pole is far cleaner than scientists thought",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/perspective-view-of-mars-north-polar-ice-cap.webp"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+          "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+          "source": "CoinDesk",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/089bca49d9f5290ea633539b959092655e4d5dd0-1250x654.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        },
+        {
+          "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+          "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png"
+        },
+        {
+          "title": "What Is Qwen? A Guide to Alibaba\u2019s AI Model Family",
+          "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_7-pID_4.png"
+        },
+        {
+          "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+          "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8KQ5K66T2B82JT01V6NF7SC/atm-cash.jpg"
+        },
+        {
+          "title": "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019",
+          "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+          "source": "CoinDesk",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/d3b0012ee91ace25714d9cd726e345705bb5bdd1-3000x1688.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        }
+      ]
+    }
+  ]
+}
