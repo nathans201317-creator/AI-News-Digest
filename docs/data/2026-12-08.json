@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-08",
+  "display_date": "December 08, 2026",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800"
+        },
+        {
+          "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800"
+        },
+        {
+          "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+          "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+          "source": "Ars Technica",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg"
+        },
+        {
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+          "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+          "source": "Ars Technica",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "Those \u2018Weaknesses\u2019 In Cryptography Due to AI? Here\u2019s Where They Reportedly Are",
+          "link": "https://gizmodo.com/those-weaknesses-in-cryptography-due-to-ai-heres-where-they-reportedly-are-2000850087",
+          "source": "Gizmodo",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://gizmodo.com/app/uploads/2026/05/huge-numbers-book-top-e1778186932383-1280x853.jpg"
+        },
+        {
+          "title": "One WhatsApp setting could be slowly filling up your phone",
+          "link": "https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/one-whatsapp-setting-could-be-slowly-filling-up-your-phone/l-intro-1796246104.jpg"
+        },
+        {
+          "title": "'Reword this without sound[ing] like we broke the law': Georgia city manager reportedly drafted a data center ordinance with a zoning district that doesn't exist using ChatGPT",
+          "link": "https://www.techradar.com/pro/reword-this-without-sound-ing-like-we-broke-the-law-georgia-city-manager-reportedly-drafted-a-data-center-ordinance-with-a-zoning-district-that-doesnt-exist-using-chatgpt",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/AztkTja5A69exagiXJ4Ttb-1920-80.jpg"
+        },
+        {
+          "title": "MSI Cyborg 15 (2026) review: a strong budget gaming laptop",
+          "link": "https://www.techradar.com/computing/gaming-laptops/msi-cyborg-15-2026-review",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/i7wFeXVcvpwqzfwfTDdA5D-1920-80.jpg"
+        },
+        {
+          "title": "Delta Air Lines Sued Over Alleged AI Surveillance Pricing",
+          "link": "https://gizmodo.com/delta-air-lines-sued-over-alleged-ai-surveillance-pricing-2000850029",
+          "source": "Gizmodo",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://gizmodo.com/app/uploads/2026/12/delta-pilot-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Startups & Funding",
+      "emoji": "\ud83d\ude80",
+      "color": "#FB923C",
+      "tint": "#FFEEE3",
+      "articles": [
+        {
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "Three water molecules may form the core of a hydrated proton",
+          "link": "https://phys.org/news/2026-12-molecules-core-hydrated-proton.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bgu-researchers-determ-1.jpg"
+        },
+        {
+          "title": "After more than 8 years and 9 flybys, BepiColombo is orbiting Mercury",
+          "link": "https://phys.org/news/2026-12-years-flybys-bepicolombo-orbiting-mercury.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/after-more-than-8-year.jpg"
+        },
+        {
+          "title": "NASA\u2019s Roman Space Telescope First Images Revealed",
+          "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg"
+        },
+        {
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg"
+        },
+        {
+          "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
+          "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+          "source": "MIT Technology Review",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
+          "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg"
+        },
+        {
+          "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+          "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg"
+        },
+        {
+          "title": "Bitcoin treasury firms split on strategy amid market downturn",
+          "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png"
+        },
+        {
+          "title": "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
+          "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png"
+        },
+        {
+          "title": "Your Hisense TV Is Spying on What You Watch\u2014And the Privacy Setting Is a Decoy",
+          "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/10/Cozy-Living-Room-TV-Interface-gID_7.png"
+        }
+      ]
+    }
+  ]
+}
