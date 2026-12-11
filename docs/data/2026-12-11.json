@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-11",
+  "display_date": "December 11, 2026",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
+          "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448"
+        },
+        {
+          "title": "The Real Questions About America\u2019s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+          "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+          "source": "WIRED",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg"
+        },
+        {
+          "title": "Jensen Huang\u2019s Classified Testimony Enrages Members of House Intel Committee",
+          "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+          "source": "WIRED",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg"
+        },
+        {
+          "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200"
+        },
+        {
+          "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
+          "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+          "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Prime-Minute.png?w=1184"
+        },
+        {
+          "title": "P802.3dj standard spins Ethernet to 1.6 terabits per second",
+          "link": "https://www.theregister.com/networks/2026/12/11/p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002",
+          "source": "The Register",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://image.theregister.com/?imageId=5316007&width=800"
+        },
+        {
+          "title": "That\u2019s No Moon says Crossfire isn\u2019t just a military game but a \u2018single-player authored experience\u2019 that has a \u2018completely separate grounded sci-fi anchor that really defines what this experience is\u2019 called the \u2018Xenobot affliction\u2019",
+          "link": "https://www.techradar.com/gaming/thats-no-moon-says-crossfire-isnt-just-a-military-game-but-a-single-player-authored-experience-that-has-a-completely-separate-grounded-sci-fi-anchor-that-really-defines-what-this-experience-is-called-the-xenobot-affliction",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/g5z8bymjPdHbNQWSA8gKh4-1920-80.jpg"
+        },
+        {
+          "title": "How to watch A Team Called Spain: World Champions online from anywhere",
+          "link": "https://www.techradar.com/entertainment/how-to-watch-a-team-called-spain-world-champions",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/x8MR4J9jhJgWJse5yPrqKJ-1920-80.jpg"
+        },
+        {
+          "title": "Jensen Huang Continues Undefeated Tour of Making Congressional Committees Really Angry",
+          "link": "https://gizmodo.com/jensen-huang-continues-undefeated-tour-of-making-congressional-committees-really-angry-2000851659",
+          "source": "Gizmodo",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://gizmodo.com/app/uploads/2026/05/GettyImages-2275586641-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Startups & Funding",
+      "emoji": "\ud83d\ude80",
+      "color": "#FB923C",
+      "tint": "#FFEEE3",
+      "articles": [
+        {
+          "title": "StrictlyVC\u2019s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+          "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/svc-mv-logo.jpg?resize=1200,675"
+        },
+        {
+          "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+          "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
+        },
+        {
+          "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+          "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829"
+        },
+        {
+          "title": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year\u2019s Record Level",
+          "link": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+          "source": "Crunchbase News",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://news.crunchbase.com/wp-content/uploads/Drone.jpeg"
+        },
+        {
+          "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+          "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+          "source": "Crunchbase News",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://news.crunchbase.com/wp-content/uploads/healthcaremain.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "APOD: 2026 December 11 \u2013 Galaxies in the Furnace",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=1024&h=676&fit=clip"
+        },
+        {
+          "title": "Twin Cyclones, Opposite Spin",
+          "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&h=480&fit=clip"
+        },
+        {
+          "title": "Irrigating green spaces and saving drinking water",
+          "link": "https://phys.org/news/2026-12-irrigating-green-spaces.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/city-green-space.jpg"
+        },
+        {
+          "title": "NASA's space station research advances future moon, Mars infrastructure",
+          "link": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasa-astronaut-tom-mar.jpg"
+        },
+        {
+          "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/red-sports-car-exhaust-pipe.webp"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+          "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2G1M9RG81KG7CSFP69XNX5A/hi-what-is-chaosgpt-an-ai-tool-that-wants-to-destroy-humanity.jpg"
+        },
+        {
+          "title": "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
+          "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos.jpg"
+        },
+        {
+          "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+          "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png"
+        },
+        {
+          "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+          "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg"
+        },
+        {
+          "title": "Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asia Express",
+          "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png"
+        }
+      ]
+    }
+  ]
+}
