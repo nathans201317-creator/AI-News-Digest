@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-12",
+  "display_date": "December 12, 2026",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
+          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675"
+        },
+        {
+          "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200"
+        },
+        {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800"
+        },
+        {
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200"
+        },
+        {
+          "title": "The Nvidia Scandal Is Reshaping the Chipmaker\u2019s Business Model",
+          "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "source": "WIRED",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "That\u2019s No Moon says Crossfire\u2019s Xenobot affliction threat is \u2018tragic\u2019 and \u2018incredibly lethal\u2019 in the story \u2014 \u2018Xenobots are a real thing... I encourage you to take a nightmare-fueled deep dive on YouTube to find a lot more about them\u2019",
+          "link": "https://www.techradar.com/gaming/thats-no-moon-says-crossfires-xenobot-affliction-threat-is-tragic-and-incredibly-lethal-in-the-story-xenobots-are-a-real-thing-i-encourage-you-to-take-a-nightmare-fueled-deep-dive-on-youtube-to-find-a-lot-more-about-them",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/PSZCc2cNKpA3hdYbhoM4xn-1920-80.jpg"
+        },
+        {
+          "title": "How to watch Big Bash League 2026/27: free streams, fixture list for BBL16 T20 cricket season",
+          "link": "https://www.techradar.com/entertainment/cricket/watch-big-bash-league-2026-27-free",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/eRxnFBRVMzggKguYFoMtq4-1920-80.jpg"
+        },
+        {
+          "title": "Congress Votes to Let Trump Try to Trample the U.S. Copyright Office",
+          "link": "https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049",
+          "source": "Gizmodo",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://gizmodo.com/app/uploads/2024/12/GettyImages-1754907256-1024x683.jpg"
+        },
+        {
+          "title": "Tesla Cybercab Leads Industry in Creepy Safety Tests",
+          "link": "https://gizmodo.com/tesla-cybercab-leads-industry-in-creepy-safety-tests-2000851948",
+          "source": "Gizmodo",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://gizmodo.com/app/uploads/2024/11/Teslas-Cybercab-robotaxi-1-1024x683.jpg"
+        },
+        {
+          "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+          "link": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+          "source": "The Register",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://image.theregister.com/?imageId=5298012&width=800"
+        }
+      ]
+    },
+    {
+      "name": "Startups & Funding",
+      "emoji": "\ud83d\ude80",
+      "color": "#FB923C",
+      "tint": "#FFEEE3",
+      "articles": [
+        {
+          "title": "The Week\u2019s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+          "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+          "source": "Crunchbase News",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://news.crunchbase.com/wp-content/uploads/Top_10_.jpeg"
+        },
+        {
+          "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
+          "link": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
+          "source": "Crunchbase News",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://news.crunchbase.com/wp-content/uploads/chasing-money-1024x576.jpg"
+        },
+        {
+          "title": "StrictlyVC\u2019s going to Google X: Join Astro Teller and Gideon Yu February 4",
+          "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024"
+        },
+        {
+          "title": "Instinct brings its AI agent to Google Messages with RCS support",
+          "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767"
+        },
+        {
+          "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+          "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "APOD: 2026 December 12 \u2013 Phaethon\u2019s Brood",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1024&h=694&fit=clip"
+        },
+        {
+          "title": "Biodiversity as Europe's strategic asset toward 2050: 127 research priorities for a resilient future",
+          "link": "https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2019/puffin.jpg"
+        },
+        {
+          "title": "Roman's detailed view of a changing galaxy",
+          "link": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fornax-a-ngc-1316-and.jpg"
+        },
+        {
+          "title": "Historical Wind Tunnel Gallery",
+          "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg"
+        },
+        {
+          "title": "Why dim software factories are the way forward",
+          "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+          "source": "MIT Technology Review",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
+          "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png"
+        },
+        {
+          "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+          "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png"
+        },
+        {
+          "title": "Ledger finds 7 more apps affected by private key vulnerability",
+          "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png"
+        },
+        {
+          "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+          "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png"
+        },
+        {
+          "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
+          "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg"
+        }
+      ]
+    }
+  ]
+}
