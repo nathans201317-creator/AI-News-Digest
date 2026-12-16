@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-16",
+  "display_date": "December 16, 2026",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+        },
+        {
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628"
+        },
+        {
+          "title": "Gemini\u2019s computer use is now free on Mac",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,3.4199101935869,100,93.160179612826"
+        },
+        {
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200"
+        },
+        {
+          "title": "Wikipedia\u2019s AI woes: Hardware demand triples costs, while scraping strains servers",
+          "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+          "source": "Ars Technica",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "Tomb Raider: Legacy of Atlantis director confirms Croft Manor has \u2018quite a lot of easter eggs\u2019 and there are \u2018collectibles and secrets\u2019 to uncover throughout the entire game",
+          "link": "https://www.techradar.com/gaming/tomb-raider-legacy-of-atlantis-director-confirms-croft-manor-has-quite-a-lot-of-easter-eggs-and-there-are-collectibles-and-secrets-to-uncover-throughout-the-entire-game",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/MS2gnSk3AYW7iZsmwtk8ET-1920-80.jpg"
+        },
+        {
+          "title": "NASA probe reveals a heliosphere structure we've never seen before",
+          "link": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/nasa-probe-reveals-a-heliosphere-structure-weve-never-seen-before/l-intro-1797396035.jpg"
+        },
+        {
+          "title": "Still need an NBN fibre upgrade? Superloop just gave you one more compelling reason to make the switch",
+          "link": "https://www.techradar.com/computing/wi-fi-broadband/still-need-an-nbn-fibre-upgrade-superloop-just-gave-you-one-more-compelling-reason-to-make-the-switch",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/zzmKpXMPYoFEkfsHb7tAqF-1920-80.jpg"
+        },
+        {
+          "title": "Security vendor Trend Micro\u2019s Japanese operation succumbs to NemesIIS attack",
+          "link": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+          "source": "The Register",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://image.theregister.com/?imageId=253100&width=800"
+        },
+        {
+          "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+          "link": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Startups & Funding",
+      "emoji": "\ud83d\ude80",
+      "color": "#FB923C",
+      "tint": "#FFEEE3",
+      "articles": [
+        {
+          "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+          "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/mettle-capital-founders.jpg?resize=1200,800"
+        },
+        {
+          "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
+          "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701"
+        },
+        {
+          "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year\u2019s Largest Agtech Deal",
+          "link": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+          "source": "Crunchbase News",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://news.crunchbase.com/wp-content/uploads/Halter_US_Cattle4-1024x683.jpg"
+        },
+        {
+          "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+          "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/06/money-grab-bryce.jpg?resize=1200,675"
+        },
+        {
+          "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+          "link": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+          "source": "Crunchbase News",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://news.crunchbase.com/wp-content/uploads/Halftime-IPO-1.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "APOD: 2026 December 16 \u2013 LBN 777: the Baby Eagle Nebula",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=763&h=1024&fit=clip"
+        },
+        {
+          "title": "Aqua Satellite Eyes Punjab Fires",
+          "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&h=480&fit=clip"
+        },
+        {
+          "title": "Succession begins at birth: How the gender of children shapes business decisions in Ethiopian businesses",
+          "link": "https://phys.org/news/2026-12-succession-birth-gender-children-business.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/succession-begins-at-b.jpg"
+        },
+        {
+          "title": "Immigration creates winners and losers in the labor market, and its effects depend on public policy",
+          "link": "https://phys.org/news/2026-12-immigration-winners-losers-labor-effects.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/immigration-1.jpg"
+        },
+        {
+          "title": "A breakthrough transistor that keeps working at a blistering 1,112\u00b0F",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/sic-transistor.webp"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+          "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg"
+        },
+        {
+          "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+          "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png"
+        },
+        {
+          "title": "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says",
+          "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg"
+        },
+        {
+          "title": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+          "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/Streamer-em-Estilo-Quadrinhos-Pop-Art-gID_7.png"
+        },
+        {
+          "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+          "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-gID_7.jpg"
+        }
+      ]
+    }
+  ]
+}
