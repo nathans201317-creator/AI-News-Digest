@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-18",
+  "display_date": "December 18, 2026",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "Anthropic wants to solve biology. It needs scientists\u2019 help.",
+          "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "source": "Ars Technica",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg"
+        },
+        {
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "source": "Ars Technica",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+        },
+        {
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
+        },
+        {
+          "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+          "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+          "source": "WIRED",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg"
+        },
+        {
+          "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "How hot is too hot for a graphics card?",
+          "link": "https://www.engadget.com/2344346/graphics-card-how-hot-is-too-hot/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/how-hot-is-too-hot-for-a-graphics-card/l-intro-1796837191.jpg"
+        },
+        {
+          "title": "GPT-6.3 Astra just digitally recreated shredded documents from Epstein's island",
+          "link": "https://www.techradar.com/ai-platforms-assistants/openais-gpt-6-3-astra-has-helped-reconstruct-182-shredded-epstein-documents-that-stumped-the-fbi-and-the-implications-go-far-beyond-the-epstein-case",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/WmB7ShA24DmjYUzJwyFt2W-1920-80.jpg"
+        },
+        {
+          "title": "Governments confirm NemesIIS break-ins, from Luxembourg to the US",
+          "link": "https://thenextweb.com/news/nemesiis-governments-confirm-break-ins-luxembourg-austria",
+          "source": "The Next Web",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.thenextweb.com/2026/12/luxembourg-city-national-eu-flags-autumn-trees.avif"
+        },
+        {
+          "title": "\u2018James Bond will return\u2019 \u2014 IO Interactive announces 007 First Light sequel as it\u2019s \u2018ready to take Bond\u2019s adventure in gaming even further'",
+          "link": "https://www.techradar.com/gaming/james-bond-will-return-io-interactive-announces-007-first-light-sequel-as-its-ready-to-take-bonds-adventure-in-gaming-even-further",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/RyqkWkzBHLgumPVLHJgU3Q-1920-80.jpg"
+        },
+        {
+          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+          "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+          "source": "Ars Technica",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Startups & Funding",
+      "emoji": "\ud83d\ude80",
+      "color": "#FB923C",
+      "tint": "#FFEEE3",
+      "articles": [
+        {
+          "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup\u2019s Revenue Will Stick",
+          "link": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+          "source": "Crunchbase News",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://news.crunchbase.com/wp-content/uploads/piggybank-seesaw.jpg"
+        },
+        {
+          "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
+          "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
+        },
+        {
+          "title": "Mercor acknowledges customers paused projects after security incident",
+          "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "Reconnecting rivers to their floodplains could help rebuild sinking deltas",
+          "link": "https://phys.org/news/2026-12-reconnecting-rivers-floodplains-rebuild-deltas.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/research-raises-hope-f.jpg"
+        },
+        {
+          "title": "To speed up muons, scientists have to make them sluggish first",
+          "link": "https://phys.org/news/2026-12-muons-scientists-sluggish.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/to-speed-up-muons-scie.jpg"
+        },
+        {
+          "title": "Space Station Festivities",
+          "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
+        },
+        {
+          "title": "NASA\u2019s Dragonfly Gears Up to Probe Titan, Element by Element",
+          "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=1024&h=682&fit=clip"
+        },
+        {
+          "title": "The Download: Changing Hollywood\u2019s longevity narrative",
+          "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+          "source": "MIT Technology Review",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+          "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg"
+        },
+        {
+          "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+          "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg"
+        },
+        {
+          "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+          "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/bitcoin-whale-decrypt-style-02-gID_7.jpg"
+        },
+        {
+          "title": "Bitget secures Dubai license for spot and margin crypto trading",
+          "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg"
+        },
+        {
+          "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+          "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg"
+        }
+      ]
+    }
+  ]
+}
