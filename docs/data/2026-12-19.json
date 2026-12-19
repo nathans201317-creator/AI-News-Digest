@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-19",
+  "display_date": "December 19, 2026",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "The year AI got better, and the backlash got worse",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "title": "Of course AI can\u2019t make GTA VI",
+          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+        },
+        {
+          "title": "Celebrities Aren\u2019t the Worst Part of the Border Control Data Exposures",
+          "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+          "source": "WIRED",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg"
+        },
+        {
+          "title": "The \u2018Dune\u2019 Universe Hates AI Weapons. We All Should",
+          "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+          "source": "WIRED",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg"
+        },
+        {
+          "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+          "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "\u2018Avengers: Doomsday\u2019 Shouldn\u2019t Have Been (Allegedly) Made Like This",
+          "link": "https://gizmodo.com/avengers-doomsday-shouldnt-have-been-allegedly-made-like-this-2000854482",
+          "source": "Gizmodo",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-doom-dolby-1280x853.jpg"
+        },
+        {
+          "title": "The best gadgets to make traveling easier this holiday season",
+          "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900"
+        },
+        {
+          "title": "How to recover deleted texts on your iPhone or Android",
+          "link": "https://www.engadget.com/2345241/how-to-recover-deleted-texts-iphone-android/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/how-to-recover-deleted-texts-on-your-iphone-or-android/l-intro-1796890216.jpg"
+        },
+        {
+          "title": "Saros composer says he approaches scoring TV shows like Chernobyl \u2018very differently\u2019 to video games, as it\u2019s a \u2018linear medium\u2019 \u2014 \u2018With a game you\u2019re trying to create a world that\u2019s in constant flux\u2019",
+          "link": "https://www.techradar.com/gaming/saros-composer-says-he-approaches-scoring-tv-shows-like-chernobyl-very-differently-to-video-games-as-its-a-linear-medium-with-a-game-youre-trying-to-create-a-world-thats-in-constant-flux",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/ujzw355vuV6zXNEyXWJUuG-1920-80.jpg"
+        },
+        {
+          "title": "Is a numeric PIN or a lettered password more secure for your phone's lock screen?",
+          "link": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/is-a-numeric-pin-or-a-lettered-password-more-secure-for-your-phones-lock-screen/l-intro-1796925156.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Startups & Funding",
+      "emoji": "\ud83d\ude80",
+      "color": "#FB923C",
+      "tint": "#FFEEE3",
+      "articles": [
+        {
+          "title": "Sequoia\u2019s returns hold up, most of its peers do not, UC\u2019s portfolio indicates",
+          "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675"
+        },
+        {
+          "title": "The Week\u2019s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+          "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+          "source": "Crunchbase News",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://news.crunchbase.com/wp-content/uploads/Top_10_.jpeg"
+        },
+        {
+          "title": "TechCrunch\u2019s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+          "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
+          "link": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/detail-of-a-yeast-ring.jpg"
+        },
+        {
+          "title": "Should you save the best for last? Not always, according to psychology",
+          "link": "https://phys.org/news/2026-12-psychology.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/tourist.jpg"
+        },
+        {
+          "title": "APOD: 2026 December 19 \u2013 Pinhole Panorama Solargraph",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=1024&h=1024&fit=clip"
+        },
+        {
+          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+          "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg"
+        },
+        {
+          "title": "AI could spot early signs of Alzheimer\u2019s in under a minute",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/brain-scan-glitch-disease.webp"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+          "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg"
+        },
+        {
+          "title": "Binance restricts KuCoin transactions following EU sanctions",
+          "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png"
+        },
+        {
+          "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
+          "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/11/north-korea-lazarus-group-dprk-hacker-decrypt-style-02-gID_7.jpg"
+        },
+        {
+          "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
+          "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png"
+        },
+        {
+          "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+          "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg"
+        }
+      ]
+    }
+  ]
+}
