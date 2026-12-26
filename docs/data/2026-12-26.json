@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-26",
+  "display_date": "December 26, 2026",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
+          "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "source": "WIRED",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg"
+        },
+        {
+          "title": "You\u2019ll Need to Update Your Phone More Often Now",
+          "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "source": "WIRED",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg"
+        },
+        {
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "Blackboard goes offline worldwide over a security incident",
+          "link": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
+          "source": "The Next Web",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.thenextweb.com/2026/12/ku-leuven-central-library-reading-room.avif"
+        },
+        {
+          "title": "2026 Is the Year Video Games Were the World",
+          "link": "https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469",
+          "source": "Gizmodo",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://gizmodo.com/app/uploads/2026/12/video-games-yir26-hed-1280x853.jpg"
+        },
+        {
+          "title": "Does the color of your HDMI cable really matter?",
+          "link": "https://www.engadget.com/2352604/does-color-hdmi-cable-really-matter/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/does-the-color-of-your-hdmi-cable-really-matter/l-intro-1797444171.jpg"
+        },
+        {
+          "title": "Reid Hoffman blames open-weight AI for a coming \u2018cybersecurity apocalypse\u2019",
+          "link": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
+          "source": "The Next Web",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.thenextweb.com/2026/12/reid-hoffman-speaking-global-entrepreneurship-summit.avif"
+        },
+        {
+          "title": "15 weird and rare phones you've probably never heard of",
+          "link": "https://www.engadget.com/2352434/weird-rare-phones-never-heard-of/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/15-weird-and-rare-phones-youve-probably-never-heard-of/l-intro-1797531697.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Startups & Funding",
+      "emoji": "\ud83d\ude80",
+      "color": "#FB923C",
+      "tint": "#FFEEE3",
+      "articles": [
+        {
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+        },
+        {
+          "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+        },
+        {
+          "title": "A look back at the European unicorns of 2026",
+          "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "AI may have solved one of math\u2019s greatest mysteries, but no human understands the proof",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/humanoid-ai-robot-hologram-screen-solving-physics-math-problems.webp"
+        },
+        {
+          "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
+          "link": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/person-being-defensive.jpg"
+        },
+        {
+          "title": "Computer simulations challenge the idea that the womb is completely dark",
+          "link": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/computer-simulations-c.jpg"
+        },
+        {
+          "title": "James Webb spots a monster black hole from the dawn of time",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/ancient-quasar-artists-concept.webp"
+        },
+        {
+          "title": "APOD: 2026 December 26 \u2013 Starry Night by Jean-Fran\u00e7ois Millet",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1024&h=822&fit=clip"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+          "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/brad-garlinghouse-xrp-ripple-decrypt-style-2-scaled-gID_7.jpg"
+        },
+        {
+          "title": "Every AI Tool You Need in 2027",
+          "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-15-gID_7.png"
+        },
+        {
+          "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+          "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png"
+        },
+        {
+          "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+          "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
+        },
+        {
+          "title": "Here\u2019s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+        }
+      ]
+    }
+  ]
+}
