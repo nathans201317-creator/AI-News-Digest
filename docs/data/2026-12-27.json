@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-27",
+  "display_date": "December 27, 2026",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "Asia-Pacific ends 2026 on high cyber alert",
+          "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+        },
+        {
+          "title": "Vibe Printing Is the Future of Manufacturing",
+          "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+          "source": "WIRED",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg"
+        },
+        {
+          "title": "It\u2019s Official. I\u2019m a Widget Guy Now",
+          "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+          "source": "WIRED",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg"
+        },
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800"
+        },
+        {
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "Sam Altman Further Bolsters the Doomsday Prepper Part of His Personal Brand",
+          "link": "https://gizmodo.com/sam-altman-further-bolsters-the-doomsday-prepper-part-of-his-personal-brand-2000856810",
+          "source": "Gizmodo",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://gizmodo.com/app/uploads/2026/12/prepper-cans-bunker-1280x854.jpg"
+        },
+        {
+          "title": "Why doesn't LG make phones anymore?",
+          "link": "https://www.engadget.com/2354102/why-doesnt-lg-make-phones-anymore/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/why-doesnt-lg-make-phones-anymore/l-intro-1797359476.jpg"
+        },
+        {
+          "title": "The important ChatGPT security settings you should be using",
+          "link": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/l-intro-1797502304.jpg"
+        },
+        {
+          "title": "I tested 4 of the world's best camera phones \u2014 and the one I'd buy might surprise you",
+          "link": "https://www.techradar.com/phones/i-compared-photos-from-the-iphone-18-pro-samsung-galaxy-s26-ultra-google-pixel-11-pro-and-motorola-signature-27-heres-which-camera-phone-id-actually-buy",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/MVWiKetPffYwzv6WpYSiVH-1920-80.jpg"
+        },
+        {
+          "title": "Veteran iOS developer says AI has ended software as we know it",
+          "link": "https://thenextweb.com/news/ios-developer-ai-end-of-software-troughton-smith",
+          "source": "The Next Web",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://media.thenextweb.com/2026/12/macintosh-se-vintage-computer-carpet-floor.avif"
+        }
+      ]
+    },
+    {
+      "name": "Startups & Funding",
+      "emoji": "\ud83d\ude80",
+      "color": "#FB923C",
+      "tint": "#FFEEE3",
+      "articles": [
+        {
+          "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+          "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+        },
+        {
+          "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+          "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "The Moon may be hiding 100 million years of exploding stars",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/supernova-over-moonlit-earth.webp"
+        },
+        {
+          "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+          "link": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-climate-shock.jpg"
+        },
+        {
+          "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/testing-fire-resistant-material.webp"
+        },
+        {
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=768&h=1024&fit=clip"
+        },
+        {
+          "title": "Brazil swelters under intense Christmas Day heat wave",
+          "link": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/crowds-filled-copacaba.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "The Year in Gaming 2026: AI Changes the Game",
+          "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/gaming-decrypt-style-gID_7.jpg"
+        },
+        {
+          "title": "The $10B question: Where is crypto safe after 2026?",
+          "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
+        },
+        {
+          "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+          "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/01/decrypt_style_kalshi-02-gID_7.png"
+        },
+        {
+          "title": "The West is building walls. Build your plan B first",
+          "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg"
+        },
+        {
+          "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
+          "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png"
+        }
+      ]
+    }
+  ]
+}
