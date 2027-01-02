@@ -1,0 +1,191 @@
+{
+  "date": "2027-01-02",
+  "display_date": "January 02, 2027",
+  "categories": [
+    {
+      "name": "AI & Machine Learning",
+      "emoji": "\ud83e\udd16",
+      "color": "#8B5CF6",
+      "tint": "#F1EDFF",
+      "articles": [
+        {
+          "title": "A bad week for Anthropic and privacy",
+          "link": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+          "source": "TechCrunch",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2304538389.jpg?w=1024"
+        },
+        {
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "source": "The Verge",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200"
+        }
+      ]
+    },
+    {
+      "name": "Big Tech & Gadgets",
+      "emoji": "\ud83c\udfe2",
+      "color": "#38BDF8",
+      "tint": "#E8F5FC",
+      "articles": [
+        {
+          "title": "The EV feature more drivers should be using to protect the battery",
+          "link": "https://www.engadget.com/2345223/ev-feature-drivers-should-use-battery-preconditioning/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/the-ev-feature-more-drivers-should-be-using-to-protect-the-battery/l-intro-1796940689.jpg"
+        },
+        {
+          "title": "Buying a PC at Costco has a few perks nobody talks about",
+          "link": "https://www.engadget.com/2345244/buying-pc-costco-perks-nobody-talks-about/",
+          "source": "Engadget",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.engadget.com/img/gallery/buying-a-pc-at-costco-has-a-few-perks-nobody-talks-about/l-intro-1796974064.jpg"
+        },
+        {
+          "title": "\u2018Not great at all:\u2019 Malfunctioning Cybercabs Cause New Year\u2019s Eve Traffic Jams",
+          "link": "https://gizmodo.com/not-great-at-all-malfunctioning-cybercabs-cause-new-years-eve-traffic-jams-2000859482",
+          "source": "Gizmodo",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://gizmodo.com/app/uploads/2027/01/police-pulling-over-cybercab-NYE-1280x629.jpg"
+        },
+        {
+          "title": "\u2018House of the Dragon\u2019 Was 2026\u2019s Most-Pirated TV Show",
+          "link": "https://gizmodo.com/house-of-the-dragon-was-2026s-most-pirated-tv-show-2000859396",
+          "source": "Gizmodo",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://gizmodo.com/app/uploads/2026/05/house-of-the-dragon-s3-2-1280x853.jpg"
+        },
+        {
+          "title": "It's been a decade since Stranger Things began. How much do you remember? Take our 30-question quiz",
+          "link": "https://www.techradar.com/entertainment/netflix/think-youre-a-true-hawkins-superfan-put-your-stranger-things-knowledge-to-the-test-with-our-30-question-quiz",
+          "source": "TechRadar",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.mos.cms.futurecdn.net/Qx5AwVqo9F9oQXtbXnCSUP-1920-80.png"
+        }
+      ]
+    },
+    {
+      "name": "Science & Research",
+      "emoji": "\ud83d\udd2c",
+      "color": "#2DD4BF",
+      "tint": "#E3F7F3",
+      "articles": [
+        {
+          "title": "Atom-scale maps reveal how electrons pair up in a superconductor",
+          "link": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/atom-scale-maps-reveal.jpg"
+        },
+        {
+          "title": "A 4.1-billion-year-old meteorite reveals a time when Mars was more like Earth",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+          "source": "ScienceDaily",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://www.sciencedaily.com/images/1920/terraforming-planet-mars.webp"
+        },
+        {
+          "title": "APOD: 2027 January 2 \u2013 Galaxies in Space",
+          "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=1024&h=682&fit=clip"
+        },
+        {
+          "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
+          "link": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+          "source": "Phys.org",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/emperor-penguin-bone-f.jpg"
+        },
+        {
+          "title": "2027 and Still Counting",
+          "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+          "source": "NASA",
+          "license": "Public domain (US government)",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?w=1024&h=682&fit=clip"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "emoji": "\ud83d\udcb0",
+      "color": "#FBBF24",
+      "tint": "#FFF7DC",
+      "articles": [
+        {
+          "title": "AI meets crypto in 2027: Beyond the hype, where is the demand?",
+          "link": "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M89THXQYH2N8V7QKNEJVZCHH/hi-trading-bots-vs-ai-agents-everything-you-need-to-know-1.jpg"
+        },
+        {
+          "title": "Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027",
+          "link": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/blockchain-decrypt-style-02-gID_7.jpg"
+        },
+        {
+          "title": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained",
+          "link": "https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained",
+          "source": "Decrypt",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-09-gID_7.png"
+        },
+        {
+          "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+          "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg"
+        },
+        {
+          "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+          "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "license": "",
+          "summary": "",
+          "paragraph": "",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MBASDKNSVDZDKGWG38X0KPKV/hi-top-hacks-list.jpg"
+        }
+      ]
+    }
+  ]
+}
